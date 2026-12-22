@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"bs-countthings-files-label": "فائلاں",
@@ -11,5 +12,30 @@
 	"bs-countthings-ve-countcharacters-mode-pagesonly": "ورقے",
 	"bs-countthings-ve-countcharacters-input-label": "ورقے",
 	"bs-countthings-droplet-articles-name": "ورقیاں دی تعداد",
-	"bs-countthings-droplet-files-name": "فائلاں دی تعداد"
+	"bs-countthings-droplet-files-name": "فائلاں دی تعداد",
+	"bs-countthings-desc": "مواد تے مبنی شماریات ݙیندی ہے",
+	"bs-countthings-chars-label": "اکھر",
+	"bs-countthings-words-label": "لفظ",
+	"bs-countthings-pages-label": "صفحے",
+	"bs-countthings-ve-countcharacters-title": "اکھر ڳݨو",
+	"bs-countthings-ve-countarticles-title": "مضمون ڳݨو",
+	"bs-countthings-ve-countfiles-title": "فائلاں ڳݨو",
+	"bs-countthings-ve-countusers-title": "ورتن آلے ڳݨو",
+	"bs-countthings-ve-countcharacters-mode-charsonly": "اکھر",
+	"bs-countthings-ve-countcharacters-mode-wordsandchars": "اکھر تے لفظ",
+	"bs-countthings-error-no-input": "کُئی صفحہ کائنی ݙتا ڳیا۔",
+	"bs-countthings-error-invalid-mode": "موڈ \"$1\" غلط ہے۔ مہربانی کر تے \"chars\"، \"words\" یا \"pages\" ورتو۔",
+	"bs-countthings-error-not-exist": "صفحہ \"$1\" موجود کائنی۔",
+	"bs-countthings-tag-countarticles-desc": "وکی وچ مضموناں دی ڳݨتری ݙکھیندے۔",
+	"bs-countthings-tag-countusers-desc": "درج تھئے ورتن آلیاں دی ڳݨتری ݙکھیندے۔",
+	"bs-countthings-tag-countfiles-desc": "وکی وچ فائلاں دی ڳݨتری ݙکھیندے۔",
+	"bs-countthings-tag-countcharacters-desc": "ݙسے ڳئے مضمون دے مواد بارے میٹا ڈیٹا بݨیندے۔ نتیجہ ہک انفوباکس ہے جیڑھا مضمون وچ رلایا ونڄ سڳدے۔ \"mode\" پیرامیٹر نال وکھو وکھ قسم دی معلومات ݙکھائی ونڄ سڳدی ہے۔",
+	"bs-countthings-droplet-articles-description": "صفحیاں دی ڳݨتری ݙکھیندے",
+	"bs-countthings-droplet-characters-name": "اکھراں دی ڳݨتری",
+	"bs-countthings-droplet-characters-description": "وکی صفحے وچ اکھراں یا لفظاں دی ڳݨتری ݙکھیندے",
+	"bs-countthings-droplet-files-description": "ساریاں چڑھایاں ڳئیاں فائلاں دی ڳݨتری ݙکھیندے",
+	"bs-countthings-droplet-user-name": "ورتن آلیاں دی ڳݨتری",
+	"bs-countthings-droplet-user-description": "سارے ورتن آلیاں دی ڳݨتری ݙکھیندے",
+	"bs-countthings-tag-countfiles-count-duplicates-label": "ڈپلیکیٹ ڳݨو",
+	"bs-countthings-tag-countcharacters-desc-mode-help": "ݙسو جو کیا ڳݨیا ونڄے: سبھ کجھ، اکھر، لفظ، اکھر تے لفظ، یا صفحے"
 }
